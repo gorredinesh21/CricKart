@@ -4,10 +4,7 @@ CrickKart is a full-stack **MERN** (MongoDB, Express, React, Node.js) e-commerce
 platform for cricket equipment, with a Material-UI interface. It ships with both
 a customer storefront and an admin dashboard.
 
-> **Attribution:** This project was originally based on the open-source MIT-licensed
-> [CricketWeapon-Store](https://github.com/MehraDevesh2022/mern-ecommerce-CricketWeapon-Store)
-> by Devesh. It has since been rebranded as CrickKart and extended with additional
-> features. The original MIT license is retained in [`LICENSE`](./LICENSE).
+
 
 ## Introduction
 
